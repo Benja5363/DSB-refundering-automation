@@ -14,7 +14,6 @@ Programmet skal indhente oplysninger om billetkøb fra DSB´s app. Det er oplysn
 - Inkluder forplejningskvittering hvis berettiget
 - Beregning af kompensering
 - Pladsbillet
-- Gem en log over allerede ansøgte rejser
 - Kunne ændre personoplysninger
 - Hent oplysninger fra rejseplanen
 - Automatisk udfyldning af webformular
@@ -98,6 +97,7 @@ Programmet tjekker hvilke rejser der er mulige at refundere og sætter dem læse
 - Brugeren skal i V1 ikke kunne ændre sine oplysninger efter programopsætning. Dette kommer i V2
 - Fang almindelige inputfejl såsom tider der ikke stemmer overens.
 - I V1 ligger der nogle simulerede rejser i en tekstfil som programmet vurderer om er mulige at refundere. I version 2 er det meningen at programmet selv skal hente oplysningerne fra eksterne tjenester som dsb's app.
+- Programmet skal gemme hvilke rejser der allerede er refunderet til en fil, så brugeren kan logge ind igen og se at de allerede har refunderet rejserne
 
 
 
